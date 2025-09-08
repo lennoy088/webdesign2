@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Products & Services</title>
+ <!-- CSS Styling -->
+   <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #2f3a46; /* Dark grey-blue background */
+            color: #e1e8ed; /* Light grey text */
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        h1, h2, h3 {
+            color: #64a6d9; /* Soft blue color */
+        }
+
+        a {
+            color: #64a6d9;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #4b8ab7; /* Slightly darker blue for hover */
+            text-decoration: underline;
+        }
+
+        /* Navigation Bar */
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #1b2a34; /* Darker blue-grey for navbar */
+            text-align: center;
+        }
+
+        li {
+            display: inline-block;
+            padding: 15px 20px;
+        }
+
+        li a {
+            color: #e1e8ed;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        li a:hover {
+            color: #64a6d9;
+        }
+
+        /* Main Content */
+        .container {
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* About Me Section */
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        /* Table Styles */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #4e5d6b;
+        }
+
+        th {
+            background-color: #3a4d62; /* Slightly darker blue */
+            color: #fff;
+        }
+
+        td {
+            background-color: #2f3a46; /* Consistent dark background for table cells */
+        }
+
+        /* Image Styles */
+        img {
+            width: 250px;
+            height: auto;
+            border-radius: 8px;
+            margin-right: 15px;
+            border: 2px solid #3a4d62;
+        }
+
+        /* Video Section */
+        video {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            margin-top: 20px;
+        }
+
+        /* Ordered List */
+        ol {
+            background-color: #344e61;
+            padding: 15px;
+            border-left: 4px solid #64a6d9;
+            margin: 20px 0;
+        }
+
+        ol li {
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background-color: #1b2a34;
+            padding: 10px 0;
+            margin-top: 30px;
+            color: #e1e8ed;
+        }
+ /* Form Styling */
+form {
+    background-color: #2a2a2a;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 30px auto;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #ccc;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+    border: 1px solid #555;
+    border-radius: 6px;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border-color: #4dabf7;
+    outline: none;
+}
+
+
+    </style>
+ 
+
+</head>
+<body>
+
+    <!-- Navigation -->
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="products.html">Products & Services</a></li>
+    </ul>
+
+    <!-- Page Heading -->
+    <h1>Our Products & Services</h1>
+
+    <p>Below are some of the products and services we offer:</p>
+
+
+    <!-- 10 Product Images -->
+    <img src="data:image/avif;base64,AAAAIGZ0eXBhdmlmAAAAAGF2aWZtaWYxbWlhZk1BMUIAAADrbWV0YQAAAAAAAAAhaGRscgAAAAAAAAAAcGljdAAAAAAAAAAAAAAAAAAAAAAOcGl0bQAAAAAAAQAAAB5pbG9jAAAAAEQAAAEAAQAAAAEAAAETAAAEWgAAAChpaW5mAAAAAAABAAAAGmluZmUCAAAAAAEAAGF2MDFDb2xvcgAAAABqaXBycAAAAEtpcGNvAAAAFGlzcGUAAAAAAAAA7QAAAO0AAAAQcGl4aQAAAAADCAgIAAAADGF2MUOBAAwAAAAAE2NvbHJuY2x4AAIAAgAGgAAAABdpcG1hAAAAAAAAAAEAAQQBAoMEAAAEYm1kYXQSAAoKGB37OxggQEDQgDLJCBIAAooooUC0gap+e8NDWqnbP98ZKa8o8qCCYmsMCiBDndAQ48J7IQ5PrfG3ADn4v6vCO08OIQG5l8PDdMuaM0hTIxeDT+RWstauTgAQVoeNU09b0cSYLowTt4whOR18JUJG1RuZJK+5PoLru8YwmIAXHTy6yzwexZJwZhAhO05sG9tSDVHQBCG9Fc41+nivq6KU8LJ+YoyqsbPl1KgTQikNhfXaJD9D7SCdlRgs4DMKFrlnFGS4WmZuQPsEt529jlQp10BaZaaEZ1A+2fLLuV5RTFvj9/CybwshoScBBwHqCvIE/m+3I1EeJfn1jAllVpUeobcCwUgg3TaOUnAZNKQvqyvkd2nvfaqm6wHWKDAXOmO7Se6NzLdoDQxdVH3+sR8kBO/fHxteG3GXw2LDc68hqxW+AZ+KKDBJF/0NO7ZViiAcY0V5KS06k6udRra6mvNVknKMthTRkEuHs0FuVf7pYUkaTqG9AnDhjAut+9r8x4XEy+GAYAbVkwlG+lOyPsSiXEv6TmRLeDnqEgfsGenWskLK8FHVZp8Fi2hnW9s8Vzc26zLcXdg6GfGZX2G0PtCHDYbuxOSsOn79HyTzv7eEMDbEFMH2spioKiHHqdluvdjxdrPzgR7U1P984PSgAy5NQsGLbJmZ/RcKugNQx9eEMPMFhB6Vxhjn+swuzWgsg0ACq2J9Csq1YR80xWydKWtaQy9Ucls3aDb+gnBk5mp1rde42PKAruauRuIb4AE49I6N+gPSdnfPehRHejCHhOzRlARgSHu7lZLK+QglufeLGaIy1nJO64CQEoixXesEZZWWOfectDTS4RT66YsmzGRon/789FPdrDZl+jUXIAyz5W05whRbqApYEztlDi4EGYk7IF5FxJ6T1lrfq4hO2vUmyOKgY5lW9xa9KSYI/oF3z2ER/VuTxbJMR95RjVQZcXTUgVF70BdYPZanGEAp+pfAOLzcivF59KL/+1r2EfEdgwueYah+KvbAVA3/5jUmcWH3/an3bwmbfs6+uz2ccH4oGMwaIhJOVoO69SDqWC/sQn2qHqeo0KGk3FwCDAcoqIvAK2QWLJ8pmBiiMqVOLcs8B58vQNqd4xycT2d9eoVuS7R/M1eqgmOpBtS/yN32EHywPbfqdG2FtxzzAvVaaiFSNScOQy/dKWZebwp13SSTsgET9tbQTQ7dYgq/78Xe2vaj2YFP5a+Gfex9EJy6VNWvLAnKWJLFKZC8YpHj7Vz8wOewfcf4UqwP1GW/KJsfGR/mTdrr33dySmc0jotimU4fGMOQX9Y+SKyYVBzcSIeMp0sd3q4+CF2byIgbqHJ+VcfFiD+GFUn08jjmDhIerGsz9TlezxWqVWjgx+Gw1fwM03HAHXAGaQF6Fl9HBHiNFQlXsSPmByKIv/6gW076C1EbweoYN/nq7si8sMzAFNh3jQzGteoL5Y4gOHkpRCGs/4rCglfNiOqI" alt="Product 1">
+APPLE MACBOOK
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSeQYfP6gHn1umVyX85EdwskDJSYvQUxv1MHmHPM8xoRMCgPH-VXmNNgDBXRlJ1ReQf-YFpGog0b3OhxdsrBycHfy_nCFeCuqBUogtUhTdAkIBY8qfUzu9CFemfmsV6p6K6LDBU&usqp=CAc" alt="Product 2">
+AFFORDABLE LENOVO
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQI8_wVYMSeUJ43cWR2xxkZ0e1ibM3YK2i6mTyf4b8Fo3SzDo0TBLXiMpZzu7p1Ma85Ot9zqFr_4CXNagpmuBJl6blbJawU6xGrpIteIGDLMVfcOQb-J2qNOCdyMuaiK00CBzlaiQ&usqp=CAc" alt="Product 3">
+HP ELITEBOOK840
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSx_tDysZ3m8NuhgAxVoPG-SQR0Mry3_nKlODcb111hSGTVSBC4cSkSwumgSOIpGnoYH_aXog3mCI0tuCQVsgmdsQ4faSIu4xSNtGDpGLWZ3BhSMI-cHKJvbYA4pmnyUSMv&usqp=CAc" alt="Product 4">
+HP ALL IN ONE
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT6Szo4pGbk4P8Wu7I_desn2jqdfH8Jcsl3KhHXknVy5_WIw2A3-9l2jQgKAGwOHZTjJmMS8I--ogfW8KpaozL0xHI3EXH4ZTYE8AcBfb4wSeohtZqig0oaGGtUdh8n3HFN&usqp=CAc" alt="Product 5">
+HUAWEI IDEA HUB
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTYD8wLp5_W7CFhe1CxhlQen4s5K2pwiqLqX-yUfINJMscYEcLLa53aQMknBwaMhGlnjVXjBCnX0y1wQ8cMWraFVIH__NQ5Ilb1HQrNRmEART9oOn8H-_2ceNKMgI8HksrXdA&usqp=CAc" alt="Product 6">
+XIAOMI REDMI
+    <img src="data:image/avif;base64,AAAAIGZ0eXBhdmlmAAAAAGF2aWZtaWYxbWlhZk1BMUIAAADrbWV0YQAAAAAAAAAhaGRscgAAAAAAAAAAcGljdAAAAAAAAAAAAAAAAAAAAAAOcGl0bQAAAAAAAQAAAB5pbG9jAAAAAEQAAAEAAQAAAAEAAAETAAACXgAAAChpaW5mAAAAAAABAAAAGmluZmUCAAAAAAEAAGF2MDFDb2xvcgAAAABqaXBycAAAAEtpcGNvAAAAFGlzcGUAAAAAAAAA7QAAAKsAAAAQcGl4aQAAAAADCAgIAAAADGF2MUOBAAwAAAAAE2NvbHJuY2x4AAIAAgAGgAAAABdpcG1hAAAAAAAAAAEAAQQBAoMEAAACZm1kYXQSAAoKGB37KpggQEDQgDLNBBIAAooooUC0gap+C2R9CY1RxPOmCKimGlCERguZSgQOu4vskbLu5anyvohoRMHdTypOZsmYN6aTJl4VgDjOJ5DrLVA/ou+NiUXXOm7klSGtiMDTC2Iua/NQAChniX0zfXfKS6nSqIhuUAsGzntBjC0xfP8g5Me30qTTdgvojrg/qXKKfzmFbY6DZJnlW+iyDGKP54dthFK2duvXNPgy/Lao3hbh8gbhKXrQIMHMwpwR4OKs/WLvlZLTBY9WbYwoMDy9UxSxNdmO4wxHXHqZjqlmUp0P/AnULa/aiD6U4ZXQ8x8SQua0dYei0wX8Pfvd8PeFw03+Kc6d7pyX/if+iJZaXJpsIoAnUSEpSbK5OiNFqdUUheE6DX35dOiDbUht9zo8X2YYUYnJqvaClF8fRCNFm1JVjJv5WBb/QWXMBEJuUQAEi48qCPz6Tt/N0xGB01sgJgJab8jmd/s8mqkxWCJkmPqqPhig9LWCHT/7ynyb6zNXIQmcSsZFJ4vUUbJRBbRZ/AjTEqrmXABMyT1HdERTYZ2q3sXRzu05o/HSL6AX94tzNm/wYjy0oFJ/WzRlYDtIJG1tejq+conyhHfXUxFDRyS8pKADfQN75kz9OYz0vztocJOzHRo41g9EOCXp0fGPCD8Km+QpWHQqR1V5trJAAPKeaWyt4uyuFF9nlni0lpWZXdiPR87LuAL/gxc8BOF0CEmik/qD6LbrkM1V4jg96D2KfRzikhuuX3omrftTOxeliDieI2KCnvNhu1R6hq5xwpFFaA2NOExhTIU=" alt="Product 7">
+APPLE MAC STUDIO
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRV7P33DKsIJrQ6c5Wh6rbqu0bD9CIo7Uqr0JhwIYOSmrKRqS2JO0sCoPrnaUDiXx0yiXkfxt3C5tDq9dXeuNQbht9EdC8ml0gAKyU3Agj3wzhwT_CvuAm_FzJNqKsmdUfozQ&usqp=CAc" alt="Product 8">
+HP M32f FHD MONITOR ON SCREEN
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSNnLho2JnB6ThvNMwvHLFltvHzwL7tCqDSFR-G_KtZR_CqWXZXajVTbnALCymDFaZ4-CXKWSgXbFlY7poBGJWAWF4XzV8gL5JtTTRkPsXurK-NKjU1OHzft7vDwYBFRKL01g&usqp=CAc" alt="Product 9">
+APPLE iMAC M3 Chip
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTbXj1jZIhL80XXsx5cU4mQahH9sLfdsmO_CqRRShqv4XLjjgnJsA-ShaDpsOJV1xwSjXTID0Bbjb0LeuCMWIcrDsXTzZ5FBDTkIpdvvFZEh3zGgTSxFELV0TWAz5JGfgPd&usqp=CAc" alt="Product 10">
+LENOVO X1 CARBON
+
+</body>
+</html>

@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me & Computer Science</title>
+
+    <!-- CSS Styling -->
+   <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #2f3a46; /* Dark grey-blue background */
+            color: #e1e8ed; /* Light grey text */
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        h1, h2, h3 {
+            color: #64a6d9; /* Soft blue color */
+        }
+
+        a {
+            color: #64a6d9;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #4b8ab7; /* Slightly darker blue for hover */
+            text-decoration: underline;
+        }
+
+        /* Navigation Bar */
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #1b2a34; /* Darker blue-grey for navbar */
+            text-align: center;
+        }
+
+        li {
+            display: inline-block;
+            padding: 15px 20px;
+        }
+
+        li a {
+            color: #e1e8ed;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        li a:hover {
+            color: #64a6d9;
+        }
+
+        /* Main Content */
+        .container {
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* About Me Section */
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        /* Table Styles */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #4e5d6b;
+        }
+
+        th {
+            background-color: #3a4d62; /* Slightly darker blue */
+            color: #fff;
+        }
+
+        td {
+            background-color: #2f3a46; /* Consistent dark background for table cells */
+        }
+
+        /* Image Styles */
+        img {
+            width: 250px;
+            height: auto;
+            border-radius: 8px;
+            margin-right: 15px;
+            border: 2px solid #3a4d62;
+        }
+
+        /* Video Section */
+        video {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            margin-top: 20px;
+        }
+
+        /* Ordered List */
+        ol {
+            background-color: #344e61;
+            padding: 15px;
+            border-left: 4px solid #64a6d9;
+            margin: 20px 0;
+        }
+
+        ol li {
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background-color: #1b2a34;
+            padding: 10px 0;
+            margin-top: 30px;
+            color: #e1e8ed;
+        }
+ /* Form Styling */
+form {
+    background-color: #2a2a2a;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 30px auto;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #ccc;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+    border: 1px solid #555;
+    border-radius: 6px;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border-color: #4dabf7;
+    outline: none;
+}
+
+
+    </style>
+ 
+</head>
+<body>
+  <ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="courses.html">Courses</a></li>
+  <li><a href="contact.html">Contact Us</a></li>
+  <li><a href="blog.html">Blog</a></li>
+  <li><a href="products.html">Products & Services</a></li>
+</ul>
+
+<!-- Heading -->
+     <h1>Our Blog</h1>
+
+        <!-- Blog Post 1 -->
+        <div class="post">
+            <h2>Getting Started with C Programming</h2>
+            <time datetime="2025-08-01">August 1, 2025</time>
+            <p>C programming is a great foundation in programming languages</p>
+
+
+
+<div class="col-lg-8 col-md-8 col-sm-12 col-xs-12">
+
+      <div class="viewpointsPostListingHeader">
+        <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+          <h3>Recent Articles</h3>
+          <a href="/category/tech-news-post/feed/" target="_blank" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f"><span class="fa fa-rss-square rssFeedLinkRecentArticles"></span></a>
+        </div>
+        <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12 viewpointsPostFilterControls">
+          <span class="viewpointsPostFilterResults" id="viewpointsPostFilterResults"></span>
+          <button class="pull-right" type="button" id="resetFilterSearch">reset</button>
+          <input class="pull-right" type="text" name="filterSearch" id="filterSearch" value="" placeholder="Search">
+        </div>
+      </div>
+
+      <div class="viewpointsPostListing" id="viewpointsPostListing">
+
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/trends/scinet-at-sc/" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/09/05151215/Scinet.jpg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/trends" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Trends</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/trends/scinet-at-sc/" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">The Lore and Legend of SC’s SCinet</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Every year at the high-performance computing (HPC) conference SC, a team of more than 200 dedicated volunteers from upwards of 80 organizations come together to develop SCinet, one of the world’s fastest temporary networks. As a co-sponsor of SC, the IEEE Computer Society (CS) plays a big role in SCinet,…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/build-your-career/adapting-industry-changes-ai" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/09/02085227/Ai-2.jpg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/build-your-career/" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Build Your Career</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/build-your-career/adapting-industry-changes-ai" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Adapting to Industry Changes in an AI-Driven Future</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  “AI won’t take your job; someone using AI will,” according to Forbes. It’s hard to open LinkedIn or a news app without being inundated with artificial intelligence (AI) upheaval. From new large language models (LLMs) to consumer apps to flashy agents, it’s impossible to ignore that AI is drastically changing…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/build-your-career/classroom-to-career" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/08/22133301/FromClassToCareer-2.jpg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/build-your-career/" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Build Your Career</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/build-your-career/classroom-to-career" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">From Classroom to Career: Skills That Shape Your Path Beyond Coding</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Key Takeaways Beyond building technical skills, new software engineers need to develop soft skills that enable them to work well with other team members. Understanding the unique needs of each industry in which a professional wants to work makes it easier to make meaningful contributions to the organization. SWEBOK streamlines…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/build-your-career/prepare-software-engineering-leadership" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/08/25073253/Leadership_JPG_2.jpg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/build-your-career/" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Build Your Career</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/build-your-career/prepare-software-engineering-leadership" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">How to Prepare for Leadership Roles in Software Engineering</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Struggling between the comfort of an individual contributor (IC) role and the desire to move into software engineering leadership? It’s a tough fork in the road that many engineers face. The idea of stepping away from hands-on technical work to move into leadership requires mastering new skills, stepping into the…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/insider-membership-news/real-world-solutions-jiebo-luo" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/01/09122316/Luo_Jiebo.jpg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/insider-membership-news" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">INSIDER</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/insider-membership-news/real-world-solutions-jiebo-luo" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Curiosity Drives Broad Innovation and Real-world Solutions</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  An Interview with Dr. Jiebo Luo – 2025 2025 Edward J. McCluskey Technical Achievement Award Recipient Dr. Jiebo Luo, the Albert Arendt Hopeman Professor of Engineering and Professor of Computer Science at the University of Rochester, is a visionary in computer vision, machine learning, and computational social science whose groundbreaking…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/insider-membership-news/top-30-shehata" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/08/02120304/Mohamed-Shehata.jpeg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/insider-membership-news" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">INSIDER</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/insider-membership-news/top-30-shehata" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Computing’s Top 30: Mohamed Shehata</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Among AI’s great promises in relation to medicine is its potential to use existing patient data—including MRIs—to identify and diagnose potential problems. Doing so has many potential benefits, including lower costs and fewer invasive patient procedures. Among the researchers making good on this promising AI potential is Mohamed Shehata. Shehata…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/insider-membership-news/interdisciplinary-computing-vipin-kumar" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2018/04/19072857/vipin-kumar-2025-1.jpeg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/insider-membership-news" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">INSIDER</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/insider-membership-news/interdisciplinary-computing-vipin-kumar" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Interdisciplinary Computing and Education for Real-World Solutions</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  An Interview with Prof. Vipin Kumar – 2025 Taylor L. Booth Education Award Recipient Prof. Vipin Kumar, a Regents Professor at the University of Minnesota, has wide-ranging research interests, which touch on several fields that have significant impact worldwide. His leadership as an educator in computer science and his authorship…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/insider-membership-news/top-30-raptis" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/07/13072030/theofanis.raptis-13.jpg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/insider-membership-news" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">INSIDER</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/insider-membership-news/top-30-raptis" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Computing’s Top 30: Theofanis Raptis</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Transitioning between two different cultures and professional roles—from working at a university in Greece to joining the National Research Council of Italy—presented Theofanis Raptis with several valuable lessons, including an understanding of what he calls an intellectual “fermentation” process. Triggered by internationalization, bilateral cooperation, and cross-discipline collaborations, this fermentation included…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/trends/human-machine-identification" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/04/05133425/AI-magnifyingglass.png" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/trends" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Trends</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/trends/human-machine-identification" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">IEEE 3152: A Standard for Transparent Human and Machine Agency Identification</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By Nell Watson
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Introduction The rapid rise of artificial intelligence (AI), deepfakes, and automated decision-making systems has made it increasingly difficult for people to tell whether they are communicating with another human being, an AI, or a blend of both. This poses serious questions about trust, security, and social cohesion, especially in high-impact…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/trends/ai-risk-and-enterprise-innovation" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/08/02115046/AI-risk.jpeg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/trends" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Trends</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/trends/ai-risk-and-enterprise-innovation" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Bridging the Governance Gap: AI, Risk, and Enterprise Innovation</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By Kapildev Deivasigamani
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Artificial intelligence (AI) is redrawing the boundaries of IT governance. Traditional frameworks built around predictability, transparency, and linear systems are ill-suited to AI and machine learning models’ dynamic, opaque, and constantly evolving nature. As organizations expand AI applications across critical sectors like healthcare, finance, and public services, the friction between…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/how-to-prepare-for-leadership-roles-in-software-engineering" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/08/25073253/Leadership_JPG_2.jpg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/build-your-career/" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Build Your Career</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/how-to-prepare-for-leadership-roles-in-software-engineering" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">How to Prepare for Leadership Roles in Software Engineering</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Struggling between the comfort of an individual contributor (IC) role and the desire to move into software engineering leadership? It’s a tough fork in the road that many engineers face. The idea of stepping away from hands-on technical work to move into leadership requires mastering new skills, stepping into the…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/trends/new-face-of-data-engineering" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/08/02113922/data_engineering.jpeg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/trends" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Trends</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/trends/new-face-of-data-engineering" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">The New Face of Data Engineering: No-Code, High Velocity, and AI-Driven</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By Nidhin Karunakaran Ponon
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Data engineering is experiencing rapid transformation due to artificial intelligence’s (AI) modification of work processes and responsibilities. AI-assisted low- and no-code solutions dominate previously code-heavy processes, delivering streamlined development and reduced complexity. This transition challenges engineers to shift from writing pure extract, transform, and load (ETL) code to managing system…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/from-classroom-to-career-skills-that-shape-your-path-beyond-coding" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/08/22133301/FromClassToCareer-2.jpg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/build-your-career/" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Build Your Career</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/from-classroom-to-career-skills-that-shape-your-path-beyond-coding" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">From Classroom to Career: Skills That Shape Your Path Beyond Coding</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Key Takeaways Beyond building technical skills, new software engineers need to develop soft skills that enable them to work well with other team members. Understanding the unique needs of each industry in which a professional wants to work makes it easier to make meaningful contributions to the organization. SWEBOK streamlines…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/insider-membership-news/top-30-kiran" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/08/02103228/KIRAN-V-K.jpeg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/insider-membership-news" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">INSIDER</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/insider-membership-news/top-30-kiran" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Computing’s Top 30: Kiran V K</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By IEEE Computer Society Team
+                              </div>
+              <div class="viewpointPostSummary">
+                                  In the academic world, professional life can feel like an endless juggle, and keeping those research, teaching, learning, mentoring, and professional contribution balls airborne all at once can be a taxing challenge. Kiran V K, however, views these various responsibilities less like a hectic juggle of discrete tasks and more…
+                              </div>
+            </div>
+          </div>
+                  <div class="viewpointPostContainer">
+                        <div class="col-lg-3 col-md-4 col-sm-5 col-xs-12 viewpointPostLeft">
+              <a href="/publications/tech-news/trends/bootstrapping-quantum-advantage" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">
+                <img src="https://ieeecs-media.computer.org/wp-media/2025/08/11074737/quantumalgorithms-e1754923671861.jpeg" class="viewpointPostImage">
+              </a>
+            </div>
+            <div class="col-lg-9 col-md-8 col-sm-7 col-xs-11 viewpointPostRight">
+                              <div class="viewpointPostSource">
+                  <a href="/publications/tech-news/trends" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Trends</a>
+                </div>
+                            <div class="viewpointPostTitle">
+                <a href="/publications/tech-news/trends/bootstrapping-quantum-advantage" data-feathr-click-track="true" data-feathr-link-aids="5cdda43ba3a493000bf82f7f">Bootstrapping the Future: From Resource Estimation to Quantum Advantage</a>
+              </div>
+              <div class="viewpointPostAuthors">
+                                  By Eric Arnold 
+                              </div>
+              <div class="viewpointPostSummary">
+                                  Quantum Algorithms That Work A central problem in quantum computing is the development of domain-specific algorithms that enable real scientific and economic contributions. Quantum algorithms in numerous domains such as finance, chemistry, physics, and biology are being developed with the intention of achieving quantum advantage, i.e. to derive deeper insights…
+                              </div>
+            </div>
+          </div>
+              </div>
+
+      <div class="col-xs-6 col-xs-offset-3 viewpointPageNoResults initHidden" id="viewpointPageNoResults">
+        There are no results for this search.
+      </div>
+
+      <div class="viewpointsLoadMorePosts">
+        <button id="loadMore" class="viewpointsLoadMorePostsButton">Load More - 21 to 40 of 2170</button>
+      </div>
+    </div>
+
+
+
+
+
+            <!-- Comment Box -->
+            <div class="comment-box">
+                <textarea placeholder="Leave a comment..." id="comment1"></textarea>
+                <button onclick="postComment('comment1', 'comments1')">Post</button>
+                <div class="comments" id="comments1"></div>
+            </div>
+        </div>
+
+        <!-- Blog Post 2 -->
+        <div class="post">
+            <h2>Why C is Still Relevant Today</h2>
+            <time datetime="2025-07-24">July 24, 2025</time>
+            <p>Despite being over 50 years old, C is still widely used in embedded systems, operating systems, and performance-critical applications. Let’s explore why developers still love it.</p>
+
+            <!-- Comment Box -->
+            <div class="comment-box">
+                <textarea placeholder="Leave a comment..." id="comment2"></textarea>
+                <button onclick="postComment('comment2', 'comments2')">Post</button>
+                <div class="comments" id="comments2"></div>
+            </div>
+        </div>
+
+        <!-- Blog Post 3 -->
+        <div class="post">
+            <h2>Tech Trends: AI Meets C</h2>
+            <time datetime="2025-07-18">July 18, 2025</time>
+            <p>As AI continues to grow, developers are looking back at C to build optimized AI models for low-power devices. This post explores how C is used with AI at the hardware level.</p>
+
+            <!-- Comment Box -->
+            <div class="comment-box">
+                <textarea placeholder="Leave a comment..." id="comment3"></textarea>
+                <button onclick="postComment('comment3', 'comments3')">Post</button>
+                <div class="comments" id="comments3"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript to handle comment posting -->
+    <script>
+        function postComment(textAreaId, containerId) {
+            const commentText = document.getElementById(textAreaId).value.trim();
+            if (commentText !== "") {
+                const commentSection = document.getElementById(containerId);
+                const newComment = document.createElement("div");
+                newComment.className = "comment";
+                newComment.textContent = commentText;
+                commentSection.appendChild(newComment);
+                document.getElementById(textAreaId).value = ""; // Clear textarea
+            }
+        }
+    </script>
+
+</body>
+
+</html>
